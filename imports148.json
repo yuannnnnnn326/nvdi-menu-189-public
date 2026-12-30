@@ -1,0 +1,483 @@
+{
+  "sha256": "73caafd0f77faf34b6c2d5ef2439cc0b07966a01dc15b57385aba605b732e14d",
+  "libraries": [
+    {
+      "name": "/usr/lib/libobjc.A.dylib"
+    },
+    {
+      "name": "/System/Library/Frameworks/UIKit.framework/UIKit"
+    },
+    {
+      "name": "/System/Library/Frameworks/Foundation.framework/Foundation"
+    },
+    {
+      "name": "/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation"
+    },
+    {
+      "name": "/System/Library/Frameworks/CoreGraphics.framework/CoreGraphics"
+    },
+    {
+      "name": "/System/Library/Frameworks/ImageIO.framework/ImageIO"
+    },
+    {
+      "name": "/usr/lib/libSystem.B.dylib"
+    }
+  ],
+  "imports": [
+    {
+      "symbol": "_OBJC_EHTYPE_id",
+      "ordinal": 1,
+      "bound_library": "/usr/lib/libobjc.A.dylib"
+    },
+    {
+      "symbol": "___objc_personality_v0",
+      "ordinal": 1,
+      "bound_library": "/usr/lib/libobjc.A.dylib"
+    },
+    {
+      "symbol": "__objc_empty_cache",
+      "ordinal": 1,
+      "bound_library": "/usr/lib/libobjc.A.dylib"
+    },
+    {
+      "symbol": "_objc_alloc",
+      "ordinal": 1,
+      "bound_library": "/usr/lib/libobjc.A.dylib"
+    },
+    {
+      "symbol": "_objc_autorelease",
+      "ordinal": 1,
+      "bound_library": "/usr/lib/libobjc.A.dylib"
+    },
+    {
+      "symbol": "_objc_autoreleasePoolPop",
+      "ordinal": 1,
+      "bound_library": "/usr/lib/libobjc.A.dylib"
+    },
+    {
+      "symbol": "_objc_autoreleasePoolPush",
+      "ordinal": 1,
+      "bound_library": "/usr/lib/libobjc.A.dylib"
+    },
+    {
+      "symbol": "_objc_autoreleaseReturnValue",
+      "ordinal": 1,
+      "bound_library": "/usr/lib/libobjc.A.dylib"
+    },
+    {
+      "symbol": "_objc_begin_catch",
+      "ordinal": 1,
+      "bound_library": "/usr/lib/libobjc.A.dylib"
+    },
+    {
+      "symbol": "_objc_copyWeak",
+      "ordinal": 1,
+      "bound_library": "/usr/lib/libobjc.A.dylib"
+    },
+    {
+      "symbol": "_objc_destroyWeak",
+      "ordinal": 1,
+      "bound_library": "/usr/lib/libobjc.A.dylib"
+    },
+    {
+      "symbol": "_objc_end_catch",
+      "ordinal": 1,
+      "bound_library": "/usr/lib/libobjc.A.dylib"
+    },
+    {
+      "symbol": "_objc_enumerationMutation",
+      "ordinal": 1,
+      "bound_library": "/usr/lib/libobjc.A.dylib"
+    },
+    {
+      "symbol": "_objc_exception_rethrow",
+      "ordinal": 1,
+      "bound_library": "/usr/lib/libobjc.A.dylib"
+    },
+    {
+      "symbol": "_objc_initWeak",
+      "ordinal": 1,
+      "bound_library": "/usr/lib/libobjc.A.dylib"
+    },
+    {
+      "symbol": "_objc_loadWeakRetained",
+      "ordinal": 1,
+      "bound_library": "/usr/lib/libobjc.A.dylib"
+    },
+    {
+      "symbol": "_objc_msgSend",
+      "ordinal": 1,
+      "bound_library": "/usr/lib/libobjc.A.dylib"
+    },
+    {
+      "symbol": "_objc_release",
+      "ordinal": 1,
+      "bound_library": "/usr/lib/libobjc.A.dylib"
+    },
+    {
+      "symbol": "_objc_retain",
+      "ordinal": 1,
+      "bound_library": "/usr/lib/libobjc.A.dylib"
+    },
+    {
+      "symbol": "_objc_retainAutorelease",
+      "ordinal": 1,
+      "bound_library": "/usr/lib/libobjc.A.dylib"
+    },
+    {
+      "symbol": "_objc_retainAutoreleaseReturnValue",
+      "ordinal": 1,
+      "bound_library": "/usr/lib/libobjc.A.dylib"
+    },
+    {
+      "symbol": "_objc_retainAutoreleasedReturnValue",
+      "ordinal": 1,
+      "bound_library": "/usr/lib/libobjc.A.dylib"
+    },
+    {
+      "symbol": "_objc_retainBlock",
+      "ordinal": 1,
+      "bound_library": "/usr/lib/libobjc.A.dylib"
+    },
+    {
+      "symbol": "_objc_storeStrong",
+      "ordinal": 1,
+      "bound_library": "/usr/lib/libobjc.A.dylib"
+    },
+    {
+      "symbol": "_objc_terminate",
+      "ordinal": 1,
+      "bound_library": "/usr/lib/libobjc.A.dylib"
+    },
+    {
+      "symbol": "_objc_unsafeClaimAutoreleasedReturnValue",
+      "ordinal": 1,
+      "bound_library": "/usr/lib/libobjc.A.dylib"
+    },
+    {
+      "symbol": "_OBJC_CLASS_$_NSObject",
+      "ordinal": 1,
+      "bound_library": "/usr/lib/libobjc.A.dylib"
+    },
+    {
+      "symbol": "_OBJC_METACLASS_$_NSObject",
+      "ordinal": 1,
+      "bound_library": "/usr/lib/libobjc.A.dylib"
+    },
+    {
+      "symbol": "_OBJC_CLASS_$_UIFont",
+      "ordinal": 2,
+      "bound_library": "/System/Library/Frameworks/UIKit.framework/UIKit"
+    },
+    {
+      "symbol": "_UIImagePNGRepresentation",
+      "ordinal": 2,
+      "bound_library": "/System/Library/Frameworks/UIKit.framework/UIKit"
+    },
+    {
+      "symbol": "_OBJC_CLASS_$_UIAlertAction",
+      "ordinal": 2,
+      "bound_library": "/System/Library/Frameworks/UIKit.framework/UIKit"
+    },
+    {
+      "symbol": "_OBJC_CLASS_$_UIAlertController",
+      "ordinal": 2,
+      "bound_library": "/System/Library/Frameworks/UIKit.framework/UIKit"
+    },
+    {
+      "symbol": "_OBJC_CLASS_$_UIApplication",
+      "ordinal": 2,
+      "bound_library": "/System/Library/Frameworks/UIKit.framework/UIKit"
+    },
+    {
+      "symbol": "_OBJC_CLASS_$_UIButton",
+      "ordinal": 2,
+      "bound_library": "/System/Library/Frameworks/UIKit.framework/UIKit"
+    },
+    {
+      "symbol": "_OBJC_CLASS_$_UIColor",
+      "ordinal": 2,
+      "bound_library": "/System/Library/Frameworks/UIKit.framework/UIKit"
+    },
+    {
+      "symbol": "_OBJC_CLASS_$_UIDevice",
+      "ordinal": 2,
+      "bound_library": "/System/Library/Frameworks/UIKit.framework/UIKit"
+    },
+    {
+      "symbol": "_OBJC_CLASS_$_UIDocumentPickerViewController",
+      "ordinal": 2,
+      "bound_library": "/System/Library/Frameworks/UIKit.framework/UIKit"
+    },
+    {
+      "symbol": "_OBJC_CLASS_$_UIImage",
+      "ordinal": 2,
+      "bound_library": "/System/Library/Frameworks/UIKit.framework/UIKit"
+    },
+    {
+      "symbol": "_OBJC_CLASS_$_UILabel",
+      "ordinal": 2,
+      "bound_library": "/System/Library/Frameworks/UIKit.framework/UIKit"
+    },
+    {
+      "symbol": "_OBJC_CLASS_$_UILongPressGestureRecognizer",
+      "ordinal": 2,
+      "bound_library": "/System/Library/Frameworks/UIKit.framework/UIKit"
+    },
+    {
+      "symbol": "_OBJC_CLASS_$_UIPanGestureRecognizer",
+      "ordinal": 2,
+      "bound_library": "/System/Library/Frameworks/UIKit.framework/UIKit"
+    },
+    {
+      "symbol": "_OBJC_CLASS_$_UIPasteboard",
+      "ordinal": 2,
+      "bound_library": "/System/Library/Frameworks/UIKit.framework/UIKit"
+    },
+    {
+      "symbol": "_OBJC_CLASS_$_UIScrollView",
+      "ordinal": 2,
+      "bound_library": "/System/Library/Frameworks/UIKit.framework/UIKit"
+    },
+    {
+      "symbol": "_OBJC_CLASS_$_UISlider",
+      "ordinal": 2,
+      "bound_library": "/System/Library/Frameworks/UIKit.framework/UIKit"
+    },
+    {
+      "symbol": "_OBJC_CLASS_$_UITextField",
+      "ordinal": 2,
+      "bound_library": "/System/Library/Frameworks/UIKit.framework/UIKit"
+    },
+    {
+      "symbol": "_OBJC_CLASS_$_UIView",
+      "ordinal": 2,
+      "bound_library": "/System/Library/Frameworks/UIKit.framework/UIKit"
+    },
+    {
+      "symbol": "_NSHomeDirectory",
+      "ordinal": 3,
+      "bound_library": "/System/Library/Frameworks/Foundation.framework/Foundation"
+    },
+    {
+      "symbol": "_OBJC_CLASS_$_NSBundle",
+      "ordinal": 3,
+      "bound_library": "/System/Library/Frameworks/Foundation.framework/Foundation"
+    },
+    {
+      "symbol": "_OBJC_CLASS_$_NSFileManager",
+      "ordinal": 3,
+      "bound_library": "/System/Library/Frameworks/Foundation.framework/Foundation"
+    },
+    {
+      "symbol": "_OBJC_CLASS_$_NSNumber",
+      "ordinal": 3,
+      "bound_library": "/System/Library/Frameworks/Foundation.framework/Foundation"
+    },
+    {
+      "symbol": "_OBJC_CLASS_$_NSString",
+      "ordinal": 3,
+      "bound_library": "/System/Library/Frameworks/Foundation.framework/Foundation"
+    },
+    {
+      "symbol": "_CFRelease",
+      "ordinal": 4,
+      "bound_library": "/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation"
+    },
+    {
+      "symbol": "___CFConstantStringClassReference",
+      "ordinal": 4,
+      "bound_library": "/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation"
+    },
+    {
+      "symbol": "___NSArray0__",
+      "ordinal": 4,
+      "bound_library": "/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation"
+    },
+    {
+      "symbol": "_kCFBooleanTrue",
+      "ordinal": 4,
+      "bound_library": "/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation"
+    },
+    {
+      "symbol": "_OBJC_CLASS_$_NSArray",
+      "ordinal": 4,
+      "bound_library": "/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation"
+    },
+    {
+      "symbol": "_OBJC_CLASS_$_NSData",
+      "ordinal": 4,
+      "bound_library": "/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation"
+    },
+    {
+      "symbol": "_OBJC_CLASS_$_NSDate",
+      "ordinal": 4,
+      "bound_library": "/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation"
+    },
+    {
+      "symbol": "_OBJC_CLASS_$_NSMutableArray",
+      "ordinal": 4,
+      "bound_library": "/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation"
+    },
+    {
+      "symbol": "_OBJC_CLASS_$_NSMutableDictionary",
+      "ordinal": 4,
+      "bound_library": "/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation"
+    },
+    {
+      "symbol": "_OBJC_CLASS_$_NSTimer",
+      "ordinal": 4,
+      "bound_library": "/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation"
+    },
+    {
+      "symbol": "_OBJC_CLASS_$_NSUserDefaults",
+      "ordinal": 4,
+      "bound_library": "/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation"
+    },
+    {
+      "symbol": "_CGBitmapContextCreate",
+      "ordinal": 5,
+      "bound_library": "/System/Library/Frameworks/CoreGraphics.framework/CoreGraphics"
+    },
+    {
+      "symbol": "_CGBitmapContextCreateImage",
+      "ordinal": 5,
+      "bound_library": "/System/Library/Frameworks/CoreGraphics.framework/CoreGraphics"
+    },
+    {
+      "symbol": "_CGBitmapContextGetData",
+      "ordinal": 5,
+      "bound_library": "/System/Library/Frameworks/CoreGraphics.framework/CoreGraphics"
+    },
+    {
+      "symbol": "_CGColorSpaceCreateDeviceRGB",
+      "ordinal": 5,
+      "bound_library": "/System/Library/Frameworks/CoreGraphics.framework/CoreGraphics"
+    },
+    {
+      "symbol": "_CGContextDrawImage",
+      "ordinal": 5,
+      "bound_library": "/System/Library/Frameworks/CoreGraphics.framework/CoreGraphics"
+    },
+    {
+      "symbol": "_CGImageGetHeight",
+      "ordinal": 5,
+      "bound_library": "/System/Library/Frameworks/CoreGraphics.framework/CoreGraphics"
+    },
+    {
+      "symbol": "_CGImageGetWidth",
+      "ordinal": 5,
+      "bound_library": "/System/Library/Frameworks/CoreGraphics.framework/CoreGraphics"
+    },
+    {
+      "symbol": "_CGImageSourceCreateThumbnailAtIndex",
+      "ordinal": 6,
+      "bound_library": "/System/Library/Frameworks/ImageIO.framework/ImageIO"
+    },
+    {
+      "symbol": "_CGImageSourceCreateWithData",
+      "ordinal": 6,
+      "bound_library": "/System/Library/Frameworks/ImageIO.framework/ImageIO"
+    },
+    {
+      "symbol": "_kCGImageSourceCreateThumbnailFromImageAlways",
+      "ordinal": 6,
+      "bound_library": "/System/Library/Frameworks/ImageIO.framework/ImageIO"
+    },
+    {
+      "symbol": "_kCGImageSourceCreateThumbnailWithTransform",
+      "ordinal": 6,
+      "bound_library": "/System/Library/Frameworks/ImageIO.framework/ImageIO"
+    },
+    {
+      "symbol": "_kCGImageSourceThumbnailMaxPixelSize",
+      "ordinal": 6,
+      "bound_library": "/System/Library/Frameworks/ImageIO.framework/ImageIO"
+    },
+    {
+      "symbol": "__dispatch_main_q",
+      "ordinal": 7,
+      "bound_library": "/usr/lib/libSystem.B.dylib"
+    },
+    {
+      "symbol": "_dispatch_async",
+      "ordinal": 7,
+      "bound_library": "/usr/lib/libSystem.B.dylib"
+    },
+    {
+      "symbol": "_dladdr",
+      "ordinal": 7,
+      "bound_library": "/usr/lib/libSystem.B.dylib"
+    },
+    {
+      "symbol": "_dlopen",
+      "ordinal": 7,
+      "bound_library": "/usr/lib/libSystem.B.dylib"
+    },
+    {
+      "symbol": "_dlsym",
+      "ordinal": 7,
+      "bound_library": "/usr/lib/libSystem.B.dylib"
+    },
+    {
+      "symbol": "dyld_stub_binder",
+      "ordinal": 7,
+      "bound_library": "/usr/lib/libSystem.B.dylib"
+    },
+    {
+      "symbol": "__Block_object_assign",
+      "ordinal": 7,
+      "bound_library": "/usr/lib/libSystem.B.dylib"
+    },
+    {
+      "symbol": "__Block_object_dispose",
+      "ordinal": 7,
+      "bound_library": "/usr/lib/libSystem.B.dylib"
+    },
+    {
+      "symbol": "__NSConcreteGlobalBlock",
+      "ordinal": 7,
+      "bound_library": "/usr/lib/libSystem.B.dylib"
+    },
+    {
+      "symbol": "__NSConcreteStackBlock",
+      "ordinal": 7,
+      "bound_library": "/usr/lib/libSystem.B.dylib"
+    },
+    {
+      "symbol": "___stack_chk_fail",
+      "ordinal": 7,
+      "bound_library": "/usr/lib/libSystem.B.dylib"
+    },
+    {
+      "symbol": "___stack_chk_guard",
+      "ordinal": 7,
+      "bound_library": "/usr/lib/libSystem.B.dylib"
+    },
+    {
+      "symbol": "_bzero",
+      "ordinal": 7,
+      "bound_library": "/usr/lib/libSystem.B.dylib"
+    },
+    {
+      "symbol": "_memcmp",
+      "ordinal": 7,
+      "bound_library": "/usr/lib/libSystem.B.dylib"
+    },
+    {
+      "symbol": "_memcpy",
+      "ordinal": 7,
+      "bound_library": "/usr/lib/libSystem.B.dylib"
+    },
+    {
+      "symbol": "_strcmp",
+      "ordinal": 7,
+      "bound_library": "/usr/lib/libSystem.B.dylib"
+    },
+    {
+      "symbol": "__Unwind_Resume",
+      "ordinal": 7,
+      "bound_library": "/usr/lib/libSystem.B.dylib"
+    }
+  ]
+}
